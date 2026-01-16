@@ -1,0 +1,48 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+.fleet/
+.zed/
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database
+*.sqlite
+*.sqlite-journal
+*.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Uploaded files (keep structure but ignore content)
+backend/storage/app/public/products/*
+!backend/storage/app/public/products/.gitignore
+
+# Node modules (already in frontend/.gitignore but adding here for clarity)
+node_modules/
+
+# Build outputs
+dist/
+build/
+.output/
+.nuxt/
+.nitro/
+.data/
